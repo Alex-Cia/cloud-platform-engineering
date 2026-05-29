@@ -1,0 +1,50 @@
+site_name: Cloud Platform Engineering Guide
+site_description: Mental models and architecture patterns for AWS platform engineering
+site_author: Alex
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+    - content.action.edit
+
+nav:
+  - Architecture Map: 01-architecture-map.md
+
+  - Identity:
+      - IAM Mental Models: 01-identity/iam-mental-models.md
+
+  - Networking:
+      - VPC Mental Models: 02-networking/vpc-mental-models.md
+
+  - Traffic Control:
+      - Overview: 03-traffic-control/index.md
+
+  - Compute:
+      - Overview: 04-compute/index.md
+
+  - Storage:
+      - Overview: 05-storage/index.md
+
+  - Databases:
+      - Overview: 06-databases/index.md
+
+  - Messaging:
+      - Overview: 07-messaging/index.md
+
+  - Observability:
+      - Overview: 08-observability/index.md
+
+  - Platform Automation:
+      - Overview: 09-platform-automation/index.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
